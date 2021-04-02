@@ -7,4 +7,4 @@ First, the 2 or 3 [letter language code](https://www.science.co.il/language/Code
 - Copy and edit `themes/hugo-initio-rladies/i18n/en.toml` to the new language
 - Copy and edit `data/month/en.toml` to the new language
 
-Serve the site and see how the new site language looks.
+Serve the site wth `hugo serve` in the console and see how the new site language looks.
