@@ -1,4 +1,4 @@
-**[Home]()**
+**[Home](https://github.com/rladies/website/wiki)**
 
 **Hugo setup**
 * [Config](https://github.com/rladies/website/wiki/Config)
