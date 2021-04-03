@@ -7,4 +7,8 @@ First, the 2 or 3 [letter language code](https://www.science.co.il/language/Code
 - Copy and edit `themes/hugo-initio-rladies/i18n/en.toml` to the new language
 - Copy and edit `data/month/en.toml` to the new language
 
-Serve the site wth `hugo serve` in the console and see how the new site language looks.
+Likely the best way to translate is to have the original language file (English) open at the same time with the file you are translating in to. This way it might be easier to catch what the original phrase was (if a translation is already attempted).  
+
+If you are translating directly on GitHub, have a look at the instructions for [adding new mentoring entries](https://github.com/rladies/website/wiki/Adding-entries-to-the-mentoring-program-page) to the website, which also includes sections on how to commit and PR directly on GitHub. Tag @Athanasiamo for review and she'll get to it asap.
+
+If you are comfortable working with git locally, clone the repo, make a branch and start translating. Once you are happy, push your branch to Github and do a PR. Tag @Athanasiamo for review and she'll get to it asap.
