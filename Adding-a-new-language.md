@@ -5,6 +5,7 @@ First, the 2 or 3 [letter language code](https://www.science.co.il/language/Code
 - Add new language to `config/_default/languages.toml`
 - Copy and edit `config/_default/menu.en.toml` to the new language
 - Copy and edit `themes/hugo-initio-rladies/i18n/en.toml` to the new language
+    - Please also add a new section at the bottom of every other language toml, which would use the string for "Read in 'new lagnuage'".
 - Copy and edit `data/month/en.toml` to the new language
 
 Likely the best way to translate is to have the original language file (English) open at the same time with the file you are translating in to. This way it might be easier to catch what the original phrase was (if a translation is already attempted).  
