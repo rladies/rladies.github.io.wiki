@@ -10,6 +10,7 @@
 
 **Contributing**
 * [Mentoring program entries](https://github.com/rladies/website/wiki/Adding-entries-to-the-mentoring-program-page)
+* [Press appearances](https://github.com/rladies/website/wiki/Adding-press-entries)
 * [Site language](https://github.com/rladies/website/wiki/Adding-a-new-language)
 * [Blog entry](https://github.com/rladies/website/wiki/Adding-a-new-blog-entry-or-translation)
 * _Working with the site_
