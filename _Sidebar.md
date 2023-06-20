@@ -9,10 +9,11 @@
 * [Why not R?](https://github.com/rladies/website/wiki/Why-we-are-not-using-an-R-package-to-render-the-site)
 
 **Contributing**
-* [Mentoring program entries](https://github.com/rladies/website/wiki/Adding-entries-to-the-mentoring-program-page)
-* [Adding a chapter](https://github.com/rladies/website/wiki/Adding-a-chapter)
-* [Press appearances](https://github.com/rladies/website/wiki/Adding-press-entries)
-* [Site language](https://github.com/rladies/website/wiki/Adding-a-new-language)
 * [Blog entry](https://github.com/rladies/website/wiki/Adding-a-new-blog-entry-or-translation)
+* [Site language](https://github.com/rladies/website/wiki/Adding-a-new-language)
+* [Press appearances](https://github.com/rladies/website/wiki/Adding-press-entries)
+* [Adding a chapter](https://github.com/rladies/website/wiki/Adding-a-chapter)
+* [Mentoring program entries](https://github.com/rladies/website/wiki/Adding-entries-to-the-mentoring-program-page)
+* [Adding a global team member](https://github.com/rladies/website/wiki/Adding-a-global-team-member)
 * _Working with the site_
     * [Local git copy](https://github.com/rladies/website/wiki/Working-on-a-local-copy)
