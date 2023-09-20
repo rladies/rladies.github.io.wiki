@@ -49,7 +49,7 @@ If you think a new social media outlet should be added to the list, contact a we
 "facebook": "username"
 "orcid": "member number"
 "meetup": "end-url"
-"mastodon": "username@server"
+"mastodon": "@username@server"
 ```
 
  ## Commit and PR the file
