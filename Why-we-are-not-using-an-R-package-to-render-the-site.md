@@ -1,7 +1,7 @@
 There are several reasons we decided to create the website purely using Hugo, rather than going through an R package.
 
 **1. The site does not have a lot of new content to be added**  
-With the exception of the blog content, the website does not need to render content from `Rmd` files, the [R-Ladies blog](https://blog.rladies.org/) does this. 
+The website does not need to render content from `Rmd` files. 
 The majority of updated content to this site is to the site's data (mentoring, directory, chapters, and events), and standard text-information. 
 Since the majority of pages on the site does not need `.Rmd`, we have opted to use standard `md` for the site content. 
 In terms of the blog, this means knitting `Rmd` to `md` for the posts to be visible on the site. The `md` files _and_ `Rmd`s for the blogposts should _both_ be committed to history. This way old blogposts need not be re-knit. 
