@@ -14,7 +14,7 @@
 
 ```sh
 # Clone
-git clone https://github.com/rladies/blog.git
+git clone https://github.com/rladies/rladies.github.io.git
 
 # Enter
 cd blog/
@@ -46,8 +46,8 @@ We are going to follow a few rules to set the header of the post to set posts ea
 - **Author**: Post author. It is not visible in the moment. We will work to make it visible and to show in a menu.
 - **Date**: Post date. Same as author. The date *must* be static, nothing like `r Sys.Date()`, otherwise everytime the blog is generate a new date is set in the blogpost. The **format must be YYYY-mm-dd**.
 - **Description**: Post subtitle. As an example, we used it to set the title of the post series of the 2018 IWD project. It shows in the posts list and in the post page.
-- **Tags**: Post tags. They should include meaningful information like date if it is a recurrent project (because dates are not shown anywhere for now). 4 or 5 tags is a good number. [Tags](http://blog.rladies.org/tags/).
-- **Categories**: Post categories. Like tags but the theme is more general. They are not visible right now. [Categories](http://blog.rladies.org/categories/).
+- **Tags**: Post tags. They should include meaningful information like date if it is a recurrent project (because dates are not shown anywhere for now). 4 or 5 tags is a good number. [Tags](https://rladies.org/tags//tags/).
+- **Categories**: Post categories. Like tags but the theme is more general. They are not visible right now. [Categories](https://rladies.org/categories/).
 
 All of the information will be shown in the post yaml, and can also be edited later.
 
@@ -70,7 +70,7 @@ categories:
 ---
 ```
 
-Your post will be created in a folder within `content/post` and you can add all the files you need for you post here. 
+Your post will be created in a folder within `content/blog` and you can add all the files you need for you post here. 
 Any images, data files or other things you need to include in your post, add them directly in the folder.
 
 As you write you post, remember to `knit` your post so have a look at how it looks like! 
@@ -86,7 +86,7 @@ You can also do this in the terminal in RStudio
 
 ```sh
 # Add the post
-git add content/post/2020-01-01-my-post
+git add content/blog/2020-01-01-my-post
 
 # Add a commit message to the post
 git commit -m "my commit message"
@@ -97,11 +97,9 @@ git push --set-upstream origin my_branch
 
 
 ## PR your changes
-Once you have pushed your changes online, make a [Pull request (PR)](https://github.com/rladies/blog/pulls) to the master branch.
-If you are working on a fork of the repository, rather than a branch, you should PR to the `fork_merge` branch, and request a review from @Athanasiamo. 
-Previews are only created for branches of this repo, not forks, so she will need to merge it into a temporarty branch to generate the preview. 
+Once you have pushed your changes online, make a [Pull request (PR)](https://github.com/rladies/blog/pulls) to the main branch.
+If you are not a member of the R-Ladies Global team, you will be working on a "fork" of the repository. 
 
-You can follow the build of the site with your post in [GitHub actions](https://github.com/rladies/blog/actions), and see the previewed page once it is done building by looking at the Netlify section of the build.
+When the PR is open ([see here](https://github.com/rladies/blog/pulls)), a person from the blog or website team will be assigned as your reviewer and will take you through the remaining process.
 
-When the PR is open ([see here](https://github.com/rladies/blog/pulls)) assign the reviewer to **Chrisy** and she can merge the branch once the post is reviewed. 
-If you like for an specific someone to review your post assign her the PR too. 
+When working on a fork, the build of the website will *always* fail, because of the secutiry settings of

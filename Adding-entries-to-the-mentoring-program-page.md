@@ -14,7 +14,7 @@ In the previous step, you made a new branch of the repository, a temporary copy 
 You will add your image to this branch, so that the image and the new entry come together.
 **Note**: the image file name needs to match _exactly_ to the name you wrote in the `json`-file.
 
-In the example images, a branch named `Athanasiamo-patch-1` was made. 
+In the example images, a branch named `drmowinckels-patch-1` was made. 
 Go to the main [repository page](https://github.com/rladies/website), and look for your new branch in the dropdown meny at the top left of the file contents table.
 
 ![Look for the branch name you made, and click it to enter it](https://github.com/rladies/website/blob/main/README_img/mentoring_edit5.png?raw=true)
