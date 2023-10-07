@@ -14,10 +14,10 @@
 
 ```sh
 # Clone
-git clone https://github.com/rladies/rladies.github.io.git
+git clone https://github.com/rladies/rladies.github.io.git rladies_website
 
 # Enter
-cd blog/
+cd rladies_website/
 
 # replace my_branch with any name you like
 # will now be working on a copy of the main repo
