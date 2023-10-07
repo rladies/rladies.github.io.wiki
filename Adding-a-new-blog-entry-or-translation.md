@@ -46,7 +46,7 @@ We are going to follow a few rules to set the header of the post to set posts ea
 - **Author**: Post author. It is not visible in the moment. We will work to make it visible and to show in a menu.
 - **Date**: Post date. Same as author. The date *must* be static, nothing like `r Sys.Date()`, otherwise everytime the blog is generate a new date is set in the blogpost. The **format must be YYYY-mm-dd**.
 - **Description**: Post subtitle. As an example, we used it to set the title of the post series of the 2018 IWD project. It shows in the posts list and in the post page.
-- **Tags**: Post tags. They should include meaningful information like date if it is a recurrent project (because dates are not shown anywhere for now). 4 or 5 tags is a good number. [Tags](https://rladies.org/tags//tags/).
+- **Tags**: Post tags. They should include meaningful information like date if it is a recurrent project (because dates are not shown anywhere for now). 4 or 5 tags is a good number. [Tags](https://rladies.org/tags/).
 - **Categories**: Post categories. Like tags but the theme is more general. They are not visible right now. [Categories](https://rladies.org/categories/).
 
 All of the information will be shown in the post yaml, and can also be edited later.
