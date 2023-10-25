@@ -1,6 +1,6 @@
 The data for the mentoring program is updated by adding new entries to the mentoring program `json`-file.
 This can be done directly in github, rather than forking or working on a local copy.
-Go to the [mentoring data edit page](https://github.com/rladies/website/edit/main/data/mentoring.json), copy a previous entry (the main bulk between two curly braces), paste it below the last entry (with a comma between entries, i.e. before your `{`), and edit the information. 
+Go to the [mentoring data edit page](https://github.com/rladies/rladies.github.io/tree/main/data/mentoring), copy a previous entry (the main bulk between two curly braces), paste it below the last entry (with a comma between entries, i.e. before your `{`), and edit the information. 
 Once you are satisfied with the new data you've entered, write a message, make sure to create a new branch, and propose the changes.
 
 
