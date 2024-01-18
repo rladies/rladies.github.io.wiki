@@ -102,4 +102,14 @@ If you are not a member of the R-Ladies Global team, you will be working on a "f
 
 When the PR is open ([see here](https://github.com/rladies/blog/pulls)), a person from the blog or website team will be assigned as your reviewer and will take you through the remaining process.
 
-When working on a fork, the build of the website will *always* fail, because of the secutiry settings of
+When working on a fork, the build of the website will run, but no preview will be created. 
+
+### Website/Blog administration take-over
+After the PR is received, someone in the @rladies/blog or @rladies/website team will have a look at your post.
+They will request changes through GitHub code review, where you will need to adapt or accept the changes they propose to your document.
+
+Once the team is satisfied with the post, they will [create a new branch from the main repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-and-deleting-branches-within-your-repository#creating-a-branch) and call it something like "fork_[newpostname]", and then [switch your PR's base branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/changing-the-base-branch-of-a-pull-request) to the newly made fork rather than `main`. 
+They will then merge your PR into this branch, and wait for a preview to be generated.
+
+Ideally, at this point, only other changes that might need to be done are editorial and up to the @rladies/blog or @rladies/website team to fix.
+They will ask for you assistance directly if anything else is needed.
