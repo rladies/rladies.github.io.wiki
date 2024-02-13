@@ -15,5 +15,6 @@
 * [Adding a chapter](https://github.com/rladies/website/wiki/Adding-a-chapter)
 * [Mentoring program entries](https://github.com/rladies/website/wiki/Adding-entries-to-the-mentoring-program-page)
 * [Adding a global team member](https://github.com/rladies/website/wiki/Adding-a-global-team-member)
+* [Adding/changing a pretty URL to an R-Ladies form](https://github.com/rladies/website/wiki/Adding-form)
 * _Working with the site_
     * [Local git copy](https://github.com/rladies/website/wiki/Working-on-a-local-copy)
