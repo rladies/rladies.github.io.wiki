@@ -13,7 +13,7 @@
 * [Site language](https://github.com/rladies/website/wiki/Adding-a-new-language)
 * [Press appearances](https://github.com/rladies/website/wiki/Adding-press-entries)
 * [Adding a chapter](https://github.com/rladies/website/wiki/Adding-a-chapter)
-* [Retiring former chapter organizers](https://github.com/rladies/rladies.github.io/wiki/Retiring-formers-organizers)
+* [Retiring former chapter organizers](https://github.com/rladies/website/wiki/Retiring-formers-organizers)
 * [Mentoring program entries](https://github.com/rladies/website/wiki/Adding-entries-to-the-mentoring-program-page)
 * [Adding a global team member](https://github.com/rladies/website/wiki/Adding-a-global-team-member)
 * [Adding/changing a pretty URL to an R-Ladies form](https://github.com/rladies/website/wiki/Adding-form)
