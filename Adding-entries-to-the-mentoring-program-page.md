@@ -1,18 +1,69 @@
-The data for the mentoring program is updated by adding new entries to the mentoring program `json`-file.
-This can be done directly in github, rather than forking or working on a local copy.
-Go to the [mentoring data edit page](https://github.com/rladies/rladies.github.io/tree/main/data/mentoring), copy a previous entry (the main bulk between two curly braces), paste it below the last entry (with a comma between entries, i.e. before your `{`), and edit the information. 
-Once you are satisfied with the new data you've entered, write a message, make sure to create a new branch, and propose the changes.
 
+We now use Hugo content files and page bundles to manage mentoring program entries. 
+Here's how to add a new mentoring entry:
 
-![Copy a previous entry](https://github.com/rladies/website/blob/main/README_img/mentoring_edit1.png?raw=true)
-![Paste it below the last entry, and make sure there is a comma between the entries](https://github.com/rladies/website/blob/main/README_img/mentoring_edit2.png?raw=true)
-![Edit the entry](https://github.com/rladies/website/blob/main/README_img/mentoring_edit3.png?raw=true)
+1.  **Using `blogdown::new_content()`:**
+
+    * Open your R session and ensure your website project is the working directory.
+    * Use the `blogdown::new_content()` function to create a new content file. You'll need to specify the path within the `content/mentoring` directory and the archetype you've created. Assuming your archetype is named `mentoring`, the command will look something like this:
+
+        ```r
+        blogdown::new_content(
+          subdir = "mentoring",
+          kind = "mentoring",
+          title = "The R-Ladies Chapter" # Replace with the chapter name
+        )
+        ```
+
+        * **`subdir = "mentoring"`**: This tells `blogdown` to create the new content within the `content/mentoring` directory.
+        * **`kind = "mentoring"`**: This specifies that you want to use the `mentoring` archetype. This archetype should contain the necessary front matter fields for your mentoring entries.
+        * **`title = "The Name of the New Mentor"`**: This will be used to generate the folder name for the page bundle and can also be used as the default title in the front matter. **Make sure to replace `"The Name of the New Mentor"` with the actual name of the mentor.**
+
+2.  **Populating the Content File:**
+
+    * The `blogdown::new_content()` function will create a new folder within `content/mentoring/`. The folder name will be based on the title you provided (e.g., `the-name-of-the-new-mentor`).
+    * Inside this folder, you'll find an `index.md` (or `index.Rmd` if your archetype uses R Markdown). Open this file and fill in the necessary information for the new mentoring entry in the front matter (the section between the `---` delimiters). This will include details like the mentor's name, their bio, links, etc., as defined in your archetype.
+    * You can also add any additional content or descriptions directly within the body of this `index.md` file.
+
+Example from the Cotonou entry
+
+```yaml
+title: R-Ladies Cotonou
+image: "cotonou.png"
+summary: "I asked the speaker on that day to share her experience from choosing her topic to presenting! She ecstatically shared that and we immediately got volunteers for the next meetup"
+date: "01-01-2019"
+mentee: "Nadeja Sero"
+mentor: ""
+article: /blog/2021-02-04-cotonout_mentoring
+```
+
+The `summary` should be a quote from the Mentee about their experience, and the `article` would be an internal link to an associated blogpost. 
+This last part is not mandatory, but it would be lovely for a blogpost written by the mentee and mentor about their experience with the program.
+
+3.  **Adding the Image (Page Bundle):**
+
+    * The new folder created by `blogdown::new_content()` is a Hugo page bundle. This means you can easily associate an image with their content.
+    * Place the image file directly inside the newly created folder (e.g., `content/mentoring/the-name-of-the-new-post/`).
+    * **Important:** The filename of the image should be consistent and referenced appropriately within your Hugo templates if needed (e.g., you might name it `featured.jpg` or the same as the folder name).
+
+4.  **Committing and Pushing Your Changes:**
+
+    * Once you've filled in the content and added the image, save the changes to the `index.md` file and the image file.
+    * Commit these changes to your local Git repository with a descriptive message (e.g., "Add new mentoring entry for \[Chapter Name]").
+    * Push your local branch to the remote GitHub repository.
+
+5.  **Creating a Pull Request:**
+
+    * Go to your repository on GitHub.
+    * You should see a notification indicating your recently pushed branch. Click the "Compare & pull request" button.
+    * Review your changes to ensure everything looks correct.
+    * Add a clear and concise title and description for your pull request, summarizing the new mentoring entry.
+    * Click the "Create pull request" button.
+
+Once the pull request is created, the website team will review your changes and merge them into the main branch, making the new mentoring entry live on the website.
 ![Write a commit message, create a new branch, and propose the changes](https://github.com/rladies/website/blob/main/README_img/mentoring_edit4.png?raw=true)
 
-Once the changes have been proposed, you will need to add an image to go along with your new entry.
-In the previous step, you made a new branch of the repository, a temporary copy that you will ask to be merged into the main repository later.
-You will add your image to this branch, so that the image and the new entry come together.
-**Note**: the image file name needs to match _exactly_ to the name you wrote in the `json`-file.
+### Further details on making a PR 
 
 In the example images, a branch named `drmowinckels-patch-1` was made. 
 Go to the main [repository page](https://github.com/rladies/website), and look for your new branch in the dropdown meny at the top left of the file contents table.
