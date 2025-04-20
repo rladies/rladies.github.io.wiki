@@ -3,7 +3,7 @@ This branch is also available for [preview online](https://dmain-bmain-r413--rla
 
 Now, we need your help to ensure these translations are accurate, natural-sounding, and align with the R-Ladies ethos.
 
-**What We're Looking For in a Review**
+## What We're Looking For in a Review
 
 * **Accuracy of Meaning:** More than just translating words directly, we need to ensure the *intended meaning* of the original English content is accurately conveyed in the target language. Sometimes a direct word-for-word translation can sound awkward or miss the point. Think about the message we're trying to get across.
 * **Clarity:** Is the translated text easy to understand and grammatically correct in the target language?
@@ -14,7 +14,7 @@ Now, we need your help to ensure these translations are accurate, natural-soundi
     * **Do Not Translate:** Function names, their arguments, and core programming keywords (like `function`, `if`, `else`, etc.) should **not** be translated. These are part of the programming language itself and need to remain in English for the code to be functional.
     * **Translate Where Appropriate:** Comments within the code should be translated to make the code's purpose and logic more accessible in the target language. Similarly, variable names can be translated if it significantly improves understanding for speakers of that language, while still maintaining clarity and consistency. Use your best judgment here – if a translated variable name becomes confusing or loses its technical meaning, it's best to leave it in English.
 
-**How to Contribute A Review**
+## How to Contribute A Review
 
 You'll be working on a copy of our repository, called a "fork," to make your edits. Here's how to get started:
 
@@ -46,15 +46,23 @@ You'll be working on a copy of our repository, called a "fork," to make your edi
         * In the description, provide a summary of the changes you've made, highlighting any adjustments to code comments or variable names and noting that you've avoided translating core code elements.
         * Click the "Create pull request" button.
 
-**Reviewing Multiple Files:**
+### Reviewing Multiple Files
 
 If you want to review several files, including those with code, you can do so all within your fork before creating a pull request:
 
 1.  **Make Multiple Edits:** Follow steps 3 and 4 above for each file you want to review and commit the changes to your fork.
 2.  **Create a Single Pull Request:** Once you've finished reviewing all the files, follow step 5 to create a single pull request. All the commits you made in your fork will be included in this one PR. This helps keep our main repository organized.
 
-**Working on a Fork: What Does It Mean?**
+### Working on a Fork: What Does It Mean?
 
 Think of a fork as your personal copy of the R-Ladies website repository. You can make any changes you like in your fork without affecting the original repository. When you create a pull request, you're essentially asking us to review the changes you made in your fork and merge them into the "deepl" branch of the main repository.
 
 Your meticulous attention to both the prose and the code within our translated content is incredibly valuable in making our resources accessible to a global R-Ladies community. Thank you for your dedication!
+
+## What happens after PR?
+
+Once the PR is in place, team member from the @rladies/website team will have a look at what you have done.
+Firstly, they will do some checks that makes sure that the general structure remains intact (all the correct yaml headers etc are still present).
+They will then try to find another person to have a second look at your review, so we can have the best translations we can. 
+
+Once everything looks good. the @rladies/website team member will remove the `translated: no` section of the yaml, indicating that this page has been reviewed, and will no longer have the auto-translate banner.
