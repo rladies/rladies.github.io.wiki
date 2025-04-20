@@ -10,6 +10,7 @@
 
 **Contributing**
 * [Blog entry](https://github.com/rladies/website/wiki/Adding-a-new-blog-entry-or-translation)
+* [Review translated content](https://github.com/rladies/website/wiki/Review-translated-content)
 * [Site language](https://github.com/rladies/website/wiki/Adding-a-new-language)
 * [Press appearances](https://github.com/rladies/website/wiki/Adding-press-entries)
 * [Adding a chapter](https://github.com/rladies/website/wiki/Adding-a-chapter)
