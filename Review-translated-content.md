@@ -63,6 +63,9 @@ Your meticulous attention to both the prose and the code within our translated c
 
 Once the PR is in place, team member from the @rladies/website team will have a look at what you have done.
 Firstly, they will do some checks that makes sure that the general structure remains intact (all the correct yaml headers etc are still present).
-They will then try to find another person to have a second look at your review, so we can have the best translations we can. 
+
+Secondly, someone from @rladies/translation will have a look at the translated content and provide feedback if they are able to do so (i.e. we have someone on staff who speaks the language well enough). 
+They will also try to find another person to have a second look at your review, so we can have the best translations we can. 
+All changes to the content will be made in your fork where your translation review is, and will automatically be update the PR with all the changes you make.
 
 Once everything looks good. the @rladies/website team member will remove the `translated: no` section of the yaml, indicating that this page has been reviewed, and will no longer have the auto-translate banner.
