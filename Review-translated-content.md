@@ -21,7 +21,7 @@ You'll be working on a copy of our repository, called a "fork," to make your edi
 1. **Find content to review**
    * Go to the [preview online](https://dmain-bmain-r413--rladies-dev.netlify.app/), and in the footer select a language you speak and want to review.
    * Find a webpage you would like to provide a review on. They all have a purple notice at the top of the document, that notifies that this is an auto-translation and provides a link to the document you can edit. 
-   * Check if someone is already working on a review of this particular page in our [translation tracking)[https://github.com/orgs/rladies/projects/11) project.
+   * Check if someone is already working on a review of this particular page in our [translation tracking](https://github.com/orgs/rladies/projects/11) project.
       * If someone is already reviewing it, or we already have a first review on the content, please go to the relevant linked version of that and indicate in the comments that you would like to provide a second review of the content.
       * If the page is not listed in our tracking system, you can proceed to the next steps.
 
